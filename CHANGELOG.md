@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- build: Update the vendored Lua modules to 2.14.0 and the schema module to 2.4.0.
+
 ## 2.1.2 (2026-11-17)
 
 - fix: The HTML dependency folder now uses the extension version, so browsers load the new files after an upgrade. (#83)
