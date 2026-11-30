@@ -23,10 +23,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-preview-colour
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-preview-colour social card: the extension name and the \"filter\" badge over the line \"Show colour swatches next to colour codes automatically\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-preview-colour: the name over the line 'Draw a colour swatch beside every colour code in the text.', with the type filter under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-preview-colour social card: the extension name and the \"filter\" badge over the line \"Show colour swatches next to colour codes automatically\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-preview-colour: the name over the line 'Draw a colour swatch beside every colour code in the text.', with the type filter under a thin line."
   # The pages live under docs/, so the "Edit this page" action needs the
   # subdirectory; without it the link points at a path that does not exist.
   repo-subdir: docs
