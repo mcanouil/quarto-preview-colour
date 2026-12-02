@@ -1,0 +1,11 @@
+---
+title: "Enabled fixture"
+format: html
+filters:
+  - preview-colour
+extensions:
+  preview-colour:
+    text: true
+---
+
+The code `#ff0000` and the text #00ff00 both get a swatch.
