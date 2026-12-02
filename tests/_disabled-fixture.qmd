@@ -1,0 +1,12 @@
+---
+title: "Disabled fixture"
+format: html
+filters:
+  - preview-colour
+extensions:
+  preview-colour:
+    enabled: false
+    text: true
+---
+
+The code `#ff0000` and the text #00ff00 get no swatch.

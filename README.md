@@ -15,6 +15,17 @@ quarto add mcanouil/quarto-preview-colour@2.1.4
 This will install the extension under the `_extensions` subdirectory.
 If you're using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.preview-colour` in the front matter of a page.
+The extension then leaves that page unchanged: no swatch is added.
+
+```yaml
+extensions:
+  preview-colour:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-preview-colour/>: every colour format, the glyph options, per-format coverage of transparency, the JSON export, and swatches you can see.
