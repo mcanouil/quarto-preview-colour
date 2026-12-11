@@ -1,0 +1,51 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-preview-colour"
+inputs:
+  - _samples
+  - ../_extensions/preview-colour
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: colours-html-light
+    source: _output/colours.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+  - name: colours-html-dark
+    source: _output/colours.html
+    kind: html
+    scheme: dark
+    viewport: {width: 1280, height: 800}
+  - name: colours-html-transparency
+    source: _output/colours.html
+    kind: html
+    scheme: dark
+    target: "#transparency-sample"
+    viewport: {width: 1280, height: 800}
+  - name: colours-pdf-1
+    source: _output/colours-pdf.pdf
+    kind: pdf
+    target: "1"
+  - name: colours-typst-1
+    source: _output/colours-typst.pdf
+    kind: pdf
+    target: "1"
+  - name: colours-docx-1
+    source: _output/colours-docx.docx
+    kind: docx
+    target: "1"
+  - name: colours-pptx-1
+    source: _output/colours-pptx.pptx
+    kind: pptx
+    target: "2"
+  - name: colours-pptx-2
+    source: _output/colours-pptx.pptx
+    kind: pptx
+    target: "3"
+  - name: colours-pptx-3
+    source: _output/colours-pptx.pptx
+    kind: pptx
+    target: "4"

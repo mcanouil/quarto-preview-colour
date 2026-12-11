@@ -9,6 +9,7 @@ authors:
 page-layout: full
 title-block-style: none
 toc: false
+lightbox: auto
 anchor-sections: false
 ---
 
@@ -57,6 +58,63 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+:::
+
+## See it in each format
+
+One short brand-palette document, rendered to each format with the filter on.
+HTML gets a clickable swatch that keeps transparency, and the other formats get the same glyph in the opaque colour.
+
+::: {.panel-tabset}
+
+## HTML
+
+::: {layout-ncol=3}
+
+![Light scheme](assets/gallery/colours-html-light.png){group="html" fig-alt="The brand palette page with a coloured dot beside each hex, rgb, hsl and named colour in the text, on a light page." width="1280" height="800" loading="lazy"}
+
+![Dark scheme](assets/gallery/colours-html-dark.png){group="html" fig-alt="The same page on a dark theme, with the dots in the same colours." width="1280" height="800" loading="lazy"}
+
+![Transparency](assets/gallery/colours-html-transparency.png){group="html" fig-alt="The transparency section on the dark page, where the translucent red dot shows its half opacity." width="800" height="102" loading="lazy"}
+
+:::
+
+## PDF
+
+::: {layout-ncol=3}
+
+![Page 1](assets/gallery/colours-pdf-1.png){group="pdf" fig-alt="The LaTeX PDF page with the palette, the code block and the transparency examples, each colour code followed by a coloured dot." width="910" height="1287" loading="lazy"}
+
+:::
+
+## Typst
+
+::: {layout-ncol=3}
+
+![Page 1](assets/gallery/colours-typst-1.png){group="typst" fig-alt="The Typst page with the palette, the code block and the transparency examples, each colour code followed by a small ring in its colour." width="910" height="1287" loading="lazy"}
+
+:::
+
+## Word
+
+::: {layout-ncol=3}
+
+![Page 1](assets/gallery/colours-docx-1.png){group="docx" fig-alt="The Word page with the palette, the code block and the transparency examples, each colour code followed by a coloured dot." width="935" height="1210" loading="lazy"}
+
+:::
+
+## PowerPoint
+
+::: {layout-ncol=3}
+
+![Slide 1](assets/gallery/colours-pptx-1.png){group="pptx" fig-alt="The palette slide, with a dot beside each hex, rgb, hsl and named colour." width="1100" height="619" loading="lazy"}
+
+![Slide 2](assets/gallery/colours-pptx-2.png){group="pptx" fig-alt="The code slide, with a dot beside the colour in the declaration." width="1100" height="619" loading="lazy"}
+
+![Slide 3](assets/gallery/colours-pptx-3.png){group="pptx" fig-alt="The transparency slide, with opaque dots where the colours had an alpha." width="1100" height="619" loading="lazy"}
 
 :::
 
