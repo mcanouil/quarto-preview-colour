@@ -63,10 +63,10 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 
 :::
 
-## See it in each format
+## One document, five formats
 
-One short brand-palette document, rendered to each format with the filter on.
-HTML gets a clickable swatch that keeps transparency, and the other formats get the same glyph in the opaque colour.
+One short brand-palette document, rendered to five formats with the filter on.
+HTML gets a clickable swatch that keeps transparency, and the other formats get a glyph of their own in the opaque colour.
 
 ::: {.panel-tabset}
 
