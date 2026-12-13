@@ -1,0 +1,48 @@
+---
+title: "Brand palette"
+subtitle: "Colours marked by preview-colour"
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    respect-user-color-scheme: true
+    format-links: false
+    output-file: colours.html
+  pdf:
+    output-file: colours-pdf
+    papersize: a4
+  typst:
+    output-file: colours-typst
+    papersize: a4
+  docx:
+    output-file: colours-docx
+  pptx:
+    output-file: colours-pptx
+---
+
+## Palette
+
+The brand colour is `#b22222`, with `rgb(10, 100, 200)` for links and `hsl(120, 60%, 30%)` for success.
+
+Named colours are marked too: rebeccapurple, cornflowerblue and darkslategray.
+
+## Code
+
+```yaml
+colours:
+  primary: "#441100"
+  accent: "#114400"
+```
+
+The declaration `background: #441100;` is marked where it stands.
+
+## Transparency
+
+::: {#transparency-sample}
+
+A translucent colour such as `rgba(255, 0, 0, 0.5)` keeps its alpha in HTML, and so do `hsla(120, 100%, 50%, 0.25)` and `rgba(0, 0, 255, 0.1)`.
+
+Other formats draw the opaque colour, as in rgba(0, 0, 255, 0.25).
+
+:::
