@@ -829,6 +829,9 @@ end
 
 --- Process Inlines to detect and merge multi-token colours.
 --- Handles colours like rgb(10, 100, 200) that are split across multiple Str/Space elements.
+--- Every other `Str` goes through `process_str` here, in the same pass.
+--- A separate `Str` pass would match the `Str` that this pass emits for OpenXML output,
+--- and add a second mark to the same colour.
 --- @param inlines table Pandoc Inlines list.
 --- @return table Modified Inlines list with multi-token colours processed.
 local function process_inlines(inlines)
@@ -838,7 +841,12 @@ local function process_inlines(inlines)
 
   local format, language = pdoc.get_quarto_format()
   if format == "unknown" then
-    return inlines
+    return inlines:map(function(elem)
+      if elem.t == "Str" then
+        return process_str(elem)
+      end
+      return elem
+    end)
   end
 
   local glyph = get_glyph_for_format(format)
@@ -896,7 +904,7 @@ local function process_inlines(inlines)
 
             if colour_mark == nil then
               -- No preview possible for this format/spec; keep the original element.
-              result:insert(elem)
+              result:insert(process_str(elem))
               i = i + 1
             else
               -- Compute the next index based on which token contained `)`.
@@ -918,17 +926,17 @@ local function process_inlines(inlines)
             end
           else
             -- Not a valid colour, keep original element.
-            result:insert(elem)
+            result:insert(process_str(elem))
             i = i + 1
           end
         else
           -- No closing paren found, keep original element.
-          result:insert(elem)
+          result:insert(process_str(elem))
           i = i + 1
         end
       else
         -- Not a starter, keep original element.
-        result:insert(elem)
+        result:insert(process_str(elem))
         i = i + 1
       end
     else
@@ -977,8 +985,7 @@ end
 --- @return table Filter table for Pandoc.
 return check.guard(checker, {
   { Meta = get_colour_preview_meta },
-  { Inlines = process_inlines }, -- Process multi-token colours first.
-  { Str = process_str },
+  { Inlines = process_inlines }, -- Process multi-token colours and single-token text colours.
   { Code = process_code },
   { Pandoc = export_detected_colours } -- Final pass: write JSON export when configured.
 })
