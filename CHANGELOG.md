@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: Show one mark, not two, for a colour such as `rgba(0, 0, 255, 0.25)` in plain text in Word and PowerPoint output. (#96)
+
 ## 2.2.0 (2026-12-02)
 
 - feat: Add the `enabled` switch. (#92)
