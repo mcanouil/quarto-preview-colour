@@ -4,7 +4,7 @@
 
 - fix: Show one mark, not two, for a colour such as `rgba(0, 0, 255, 0.25)` in plain text in Word and PowerPoint output. (#96)
 - fix: Keep escaped text, such as `\<b\>`, as text in HTML output when it stands next to a colour and `text` is on.
-- fix: Print text next to a colour as written in Typst and PDF output. Escaped `--` and quotes stay as typed instead of turning into dashes and curly quotes, and characters such as `*` or a backtick no longer break the Typst render.
+- fix: Print text next to a colour as written in Typst and PDF output. Escaped `--` and single quotes no longer turn into dashes and curly quotes, and characters such as `*` or a backtick no longer break the Typst render.
 - fix: Accept spaces inside a colour function, such as `rgb( 1, 2, 3)`, which stopped the render.
 - build: Update the vendored Lua modules to 2.23.0.
 
