@@ -5,3 +5,6 @@
 /_disabled-fixture.html
 /_enabled-fixture_files/
 /_disabled-fixture_files/
+/_escape-fixture.*
+!/_escape-fixture.qmd
+/_escape-fixture_files/
