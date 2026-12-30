@@ -1,0 +1,14 @@
+---
+title: "Escaped text fixture"
+filters:
+  - preview-colour
+extensions:
+  preview-colour:
+    text: true
+---
+
+Text \<b\>bold\</b\>#ff0000 end.
+
+Code `rgb( 1, 2, 3)`, `rgb (4, 5, 6)`, `hsl( 0, 50%, 50% )`, and `hwb( 0 0% 0%)`.
+
+Plain rgb( 7, 8, 9) here.
