@@ -8,3 +8,5 @@
 /_escape-fixture.*
 !/_escape-fixture.qmd
 /_escape-fixture_files/
+/_json-fail-fixture.html
+/_json-fail-fixture_files/

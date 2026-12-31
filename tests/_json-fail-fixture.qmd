@@ -1,0 +1,12 @@
+---
+title: "JSON export to a folder that does not exist"
+format: html
+filters:
+  - preview-colour
+extensions:
+  preview-colour:
+    json: true
+    json-file: missing-folder/colours.json
+---
+
+`#ff0000`
