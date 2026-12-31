@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- fix: A wrong option, or a JSON export that cannot be written, no longer stops a Quarto 2 build. Both versions now show a warning and write the page.
+- fix: A wrong option, or a JSON export that cannot be written, no longer stops a Quarto 2 build. Both versions now show a warning and write the page. (#100)
 
 ## 2.2.1 (2026-12-30)
 
