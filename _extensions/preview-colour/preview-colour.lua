@@ -939,13 +939,13 @@ local function export_detected_colours(doc)
 
   local ok, encoded = pcall(quarto.json.encode, payload)
   if not ok then
-    log.log_error(EXTENSION_NAME, 'Failed to encode JSON payload: ' .. tostring(encoded))
+    log.log_warning(EXTENSION_NAME, 'Failed to encode JSON payload: ' .. tostring(encoded))
     return doc
   end
 
   local file, err = io.open(json_export_file, 'w')
   if not file then
-    log.log_error(EXTENSION_NAME, 'Failed to write JSON export to "' .. json_export_file .. '": ' .. (err or 'unknown error'))
+    log.log_warning(EXTENSION_NAME, 'Failed to write JSON export to "' .. json_export_file .. '": ' .. (err or 'unknown error'))
     return doc
   end
   file:write(encoded)
